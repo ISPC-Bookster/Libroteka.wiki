@@ -1,1 +1,5 @@
-Welcome to the ProyectoEquipo wiki!
+# Programación Web i
+
+- Equipo: Bookster
+- Proyecto: Libroteka
+- Cohorte: 2023
