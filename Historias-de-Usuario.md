@@ -1,26 +1,29 @@
-HU-001 Web para comprar libros
-Atraer a los usuarios con los últimos lanzamientos en libros e informarlos sobre las últimas novedades en libros agregados de manera atractiva y podrá explorarlos y comprarlos.
 
-HU-002 Accesibilidad universal
+### HU-001 Web para comprar libros 
+Atraer a los usuarios con los últimos lanzamientos en libros  e informarlos sobre las últimas novedades en libros agregados de manera atractiva y podrá explorarlos y comprarlos.
+
+### HU-002 Accesibilidad universal
+
 Los usuarios podrán acceder a contenido accesible de manera comoda y sin barreras gracias a contenido con etiquetas aplicadas para que puedan ser leidas por un lector de pantalla
+	
+### HU-003 Ofertas exclusivas
+Los usuarios verán una sección dedicada a "Ofertas Exclusivas" en la aplicación "Libroteka" para poder ahorrar durante sus compras. 
 
-HU-003 Ofertas exclusivas
-Los usuarios verán una sección dedicada a "Ofertas Exclusivas" en la aplicación "Libroteka" para poder ahorrar durante sus compras.
+Dentro de esta sección, encontrarán promociones especiales y descuentos destacados. 
 
-Dentro de esta sección, encontrarán promociones especiales y descuentos destacados.
+Cuando un usuario navega por la aplicación y encuentra un libro que está en oferta exclusiva, se mostrará claramente el precio rebajado. 
 
-Cuando un usuario navega por la aplicación y encuentra un libro que está en oferta exclusiva, se mostrará claramente el precio rebajado.
-
-Los usuarios podrán hacer clic en las ofertas para obtener más detalles y agregar los libros con descuento a su carrito de compras.
+Los usuarios podrán hacer clic en las ofertas para obtener más detalles y agregar los libros con descuento a su carrito de compras. 
 
 Si un usuario realiza una búsqueda de libros, los resultados incluirán libros que están actualmente en oferta exclusiva.
 
-HU-004 Busqueda Personalizada
-Cuando un usuario desea buscar un libro específico podrá utiliza la barra de búsqueda y selecciona un criterio (género, autor o título).
+### HU-004 Busqueda Personalizada	
+Cuando un usuario desea buscar un libro específico podrá utiliza la barra de búsqueda y selecciona un criterio (género, autor o título). 
 
 El sistema mostrará una lista de libros que coincidan con el criterio de búsqueda seleccionado.
 
-#HU-005 Registro de usuario Cuando un usuario nuevo accede a la aplicación "Libroteka" y desea registrarse o cuando un usuario quiere realizar el pago
+#HU-005 Registro de usuario
+Cuando un usuario nuevo accede a la aplicación "Libroteka" y desea registrarse o cuando un usuario quiere realizar el pago
 
 El usuario verá un formulario de registro que solicitará información básica, como nombre, dirección de correo electrónico y contraseña.
 
@@ -32,7 +35,8 @@ El usuario recibirá un correo electrónico de confirmación de registro.
 
 Después del registro, el usuario podrá acceder a su cuenta y realizar compras, así como acceder a características personalizadas, como la gestión de su lista de deseos o reseñas de libros.
 
-HU-006 - Validación de Correo Electrónico
+### HU-006 - Validación de Correo Electrónico
+
 El sistema verificará que la dirección de correo electrónico proporcionada tenga un formato válido (por ejemplo, que incluya un "@" y un dominio válido).
 
 Si la dirección de correo electrónico no cumple con el formato válido, se mostrará un mensaje de error indicando que la dirección de correo electrónico es inválida.
@@ -45,7 +49,9 @@ Después de la validación exitosa, el sistema marcará la dirección de correo 
 
 El usuario podrá recibir correos electrónicos importantes de la aplicación, como confirmaciones de compra o actualizaciones de cuenta.
 
-HU-007 - Recuperación de Contraseña
+
+### HU-007 - Recuperación de Contraseña 
+
 El sistema solicitará al usuario que ingrese su dirección de correo electrónico asociada a su cuenta.
 
 Una vez ingresada la dirección de correo electrónico, el sistema verificará si esa dirección de correo existe en la base de datos.
@@ -62,18 +68,23 @@ Después de que el usuario establezca su nueva contraseña, se le redirigirá a 
 
 El sistema deberá mostrar un mensaje de confirmación indicando que la contraseña se ha recuperado con éxito.
 
-HU-008 Catálogo por categorías
+### HU-008 Catálogo por categorías
+
 El sistema cargará una página o pantalla que muestre una lista de todos los libros disponibles en la aplicación.
 
-Los libros se presentarán de manera organizada, posiblemente paginados o con opciones de desplazamiento, para permitir una exploración efectiva. Cada libro se mostrará con detalles como el título, autor, género, portada y una breve descripción.
+Los libros se presentarán de manera organizada, posiblemente paginados o con opciones de desplazamiento, para permitir una exploración efectiva.
+Cada libro se mostrará con detalles como el título, autor, género, portada y una breve descripción.
 
 Los usuarios podrán utilizar filtros y opciones de búsqueda avanzada, como género, autor, título, calificaciones, etc., para refinar su búsqueda y encontrar libros específicos.
 
-Los usuarios podrán hacer clic en un libro para obtener más información detallada sobre él, incluyendo sinopsis, precio y opciones de compra. Los usuarios tendrán la capacidad de agregar libros a su lista de deseos o carrito de compras desde esta pantalla.
+Los usuarios podrán hacer clic en un libro para obtener más información detallada sobre él, incluyendo sinopsis, precio y opciones de compra.
+Los usuarios tendrán la capacidad de agregar libros a su lista de deseos o carrito de compras desde esta pantalla.
 
 La página permitirá una navegación fácil y rápida a través del catálogo, asegurando que los usuarios puedan encontrar libros de su interés de manera eficiente.
 
-HU-010 Página de cada libro
+
+### HU-010 Página de cada libro
+
 El sistema cargará una página o pantalla que mostrará información detallada sobre el libro seleccionado.
 
 Los detalles del libro incluirán el título, autor, género, portada, sinopsis, precio, editorial, año de publicación y cualquier otra información relevante.
@@ -88,7 +99,8 @@ La página permitirá una navegación fácil para regresar a la lista de resulta
 
 Si el usuario decide realizar la compra, se proporcionarán instrucciones claras para completar la transacción.
 
-HU-011 Carrito de compras
+### HU-011 Carrito de compras 
+
 El libro seleccionado se agrega al carrito de compras del usuario.
 
 El sistema muestra una confirmación visual de que el libro se ha agregado al carrito.
@@ -103,7 +115,8 @@ Los usuarios pueden acceder al carrito de compras desde cualquier parte de la ap
 
 Cuando los usuarios decidan finalizar su compra, podrán acceder al carrito, revisar los libros seleccionados y proceder al proceso de pago.
 
-HU-012 Sección de ayuda
+### HU-012 Sección de ayuda
+
 La aplicación muestra una sección de ayuda que contiene información útil, preguntas frecuentes, tutoriales o enlaces a recursos de soporte.
 
 Los usuarios pueden navegar por la sección de ayuda de manera intuitiva y encontrar respuestas a sus preguntas.
@@ -118,7 +131,8 @@ Si la sección de ayuda se encuentra en línea (por ejemplo, en un sitio web), l
 
 El acceso a la sección de ayuda es consistente y está disponible en todas las partes de la aplicación donde los usuarios puedan necesitar asistencia.
 
-HU-013 Reseñas y puntuación del libro
+### HU-013 Reseñas y puntuación del libro
+
 La aplicación permite al usuario redactar una reseña detallada del libro, que puede incluir comentarios, críticas y opiniones personales.
 
 El usuario puede calificar el libro otorgándole una puntuación numérica (por ejemplo, de 1 a 5 estrellas).
@@ -137,7 +151,9 @@ La aplicación realiza un seguimiento de la cantidad total de reseñas y la punt
 
 Si un usuario no ha iniciado sesión, se le solicita hacerlo antes de escribir una reseña o dar una puntuación.
 
-HU-014 Pagar el carrito de compra
+
+### HU-014 Pagar el carrito de compra
+
 El sistema muestra al usuario un resumen detallado de los libros que están en su carrito de compra, incluyendo el título, autor y precio de cada libro.
 
 El usuario tiene la opción de modificar la cantidad de ejemplares de cada libro o eliminar libros del carrito.
@@ -152,11 +168,14 @@ El usuario tiene la opción de guardar su información de pago para futuras comp
 
 Una vez que el usuario confirma la compra, el sistema procesa el pago de manera segura y muestra una confirmación de la transacción.
 
-El usuario recibe un correo electrónico de confirmación de la compra con los detalles de los libros adquiridos y el comprobante de pago. Los libros comprados se eliminan automáticamente del carrito de compra del usuario.
+El usuario recibe un correo electrónico de confirmación de la compra con los detalles de los libros adquiridos y el comprobante de pago.
+Los libros comprados se eliminan automáticamente del carrito de compra del usuario.
 
 Los libros comprados quedan disponibles en la cuenta del usuario para su lectura o descarga, según el formato de los libros (físico o digital).
 
-HU-016 Historial de compra
+
+### HU-016 Historial de compra
+
 El sistema muestra una lista de todas las compras previas del usuario, organizadas cronológicamente desde la más reciente hasta la más antigua.
 
 Para cada compra en la lista, se muestran detalles como la fecha de la compra, el número de pedido o factura, la lista de libros adquiridos con sus títulos, autores y precios individuales, y el costo total de la compra.
@@ -171,7 +190,8 @@ El historial de compra es accesible en cualquier momento y desde cualquier dispo
 
 El sistema garantiza la seguridad de la información de compra y protege los datos personales del usuario.
 
-HU-017 Notificaciones por email
+### HU-017 Notificaciones por email 
+
 El sistema muestra una página de configuración de notificaciones por correo electrónico donde el usuario puede habilitar o deshabilitar diferentes tipos de notificaciones, como notificaciones de estado de pedido, promociones y actualizaciones del sitio.
 
 El usuario puede seleccionar la frecuencia de las notificaciones (por ejemplo, diarias, semanales o en tiempo real) según su preferencia.
@@ -180,19 +200,24 @@ Para las notificaciones de estado de pedido, el usuario puede optar por recibir 
 
 Las notificaciones de promociones incluirán ofertas especiales, descuentos y novedades de libros que puedan interesar al usuario.
 
-Las notificaciones de actualizaciones del sitio informarán al usuario sobre nuevas características, cambios en la plataforma y eventos relevantes. El usuario puede guardar sus preferencias de notificación y actualizarlas en cualquier momento.
+Las notificaciones de actualizaciones del sitio informarán al usuario sobre nuevas características, cambios en la plataforma y eventos relevantes.
+El usuario puede guardar sus preferencias de notificación y actualizarlas en cualquier momento.
 
 Las notificaciones se envían al correo electrónico registrado en la cuenta del usuario y cumplen con las regulaciones de privacidad y protección de datos.
 
 El usuario recibe una confirmación por correo electrónico después de cambiar sus preferencias de notificación.
 
-HU-018 Sobre Nosotros
+### HU-018 Sobre Nosotros 
+
 El usuario es redirigido redirige a la pagina "Sobre Nosotros" para poder ver quien esta detras de la pagina Libroteka
 
-HU-019 Contacto
+### HU-019 Contacto
+
 El usuario es redirigido redirige a la pagina "Contacto" para poder contactarme con los dueños de la pagina
 
-HU-020 Menú de navegación
+
+### HU-020 Menú de navegación
+
 En la parte superior de la página, el usuario ve un menú de navegación claramente visible y accesible que incluye enlaces a las secciones clave de la aplicación, como ""Inicio"", ""Explorar Libros"", ""Carrito de Compras"", ""Perfil"", ""Ayuda"" y ""Cerrar Sesión"".
 
 Los enlaces del menú de navegación cambian de color o se resaltan cuando el usuario coloca el cursor sobre ellos para indicar la interactividad.
@@ -206,3 +231,10 @@ El menú de navegación se mantiene visible en todo momento mientras el usuario 
 Los íconos o etiquetas de texto en el menú son intuitivos y proporcionan una descripción clara de la función de cada enlace.
 
 Los cambios en el menú de navegación se guardan y se aplican a todas las páginas de la aplicación.
+
+
+
+
+
+
+
