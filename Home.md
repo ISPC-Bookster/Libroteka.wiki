@@ -1,4 +1,4 @@
-# Programación Web 1
+# Programación Web 2
 
 - Equipo: Bookster
 - Proyecto: Libroteka
