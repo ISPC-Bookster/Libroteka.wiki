@@ -19,26 +19,46 @@ Participantes:
 
 La plannig tuvo como temas destacados:
 
-Elección del rubro de la página
-Posibles nombres de la tienda
-Asignación de roles
-Conocer las fortalezas y habilidades de los miembros del grupo
-Designación de tareas
-Generación de historias de usuario, que luego seguimos puliendo
-Debatimos sobre estética de la página y a que publico iba a ir apuntada
-Las tareas se repartieron de la siguiente manera:
-
-Gallardo Rios Agustín Nicolás: Creación de landing page, normalización de estilos CSS y documentación en formulario IEEE-830.
-Gillini Emiliano: Back-end: Creación de base de datos, modularización y diagrama de clases, front-end: creación de landing page.
-Maldonado Florencia Belén: Creación de la página Nosotros y documentación del proyecto en GitHub, creación del tablero estilo Kanban de seguimiento del proyecto.
-Moreno Milton José Luis: Creación de la página Productos, verificación de la función responsive de las secciones.
-Maldonado José: Creación de la página Contacto.
-Merlo Ana Rocío: Normalización de estilos CSS, verificación de las funcionalidades creadas con Bootstrap.
-
+* Revisión y elección del proyecto 
+* Definición de roles y designación del scrum master
+* Definición de estructura de la wiki
+* Conocer las fortalezas y habilidades de los miembros del equipo
+* Generación de historias de usuario, que luego seguiremos puliendo
+* Designación de tareas
 
 ## Daily
 
+Fecha: 23/04/2024
+
 ## Retrospective
+
+Fecha: 26/04/2024.
+
+Participantes:
+
+* Cardozo Axel 
+* Villarreal Barroso Ángel  
+* Sapp Jorgelina 
+* Maldonado Florencia
+* Daniel Alejandro Segall  
+* Santiago Leandro  
+* Zapata Mónica Valeria 
+* Suarez Juan Pablo
+* Gesto Giuliana Sofía
+* Pucheta Iceta Luciana
+
+Al finalizar el sprint 0, pudimos comentar cuales fueron los puntos altos de nuestro trabajo y los aspectos que necesitamos trabajar a futuro para mejorar como equipo nuestro desempeño.
+
+A mantener:
+
+* Colaboración entre los miembros
+* Designación de roles, cada uno se sintió cómodo en la tarea asignada
+* Comunicación
+
+A mejorar:
+
+* Refinar plazos de estimación y planificación
+* Organización de las reuniones
 
 # Sprint 1
 
