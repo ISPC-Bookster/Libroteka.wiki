@@ -29,5 +29,4 @@ Luciana, Pucheta Iceta | Developer
 
 * Giuliana Sofía Gesto - Mail: Yellowgsg@gmail.com / Usuario de GitHub: gsgesto
 
-* Luciana Pucheta Iceta - Mail: puchetaluchi@gmail.com
-Luchipucheta
+* Luciana Pucheta Iceta - Mail: puchetaluchi@gmail.com / Usuario de GitHub: Luchipucheta
