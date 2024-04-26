@@ -20,6 +20,7 @@ Participantes:
 La plannig tuvo como temas destacados:
 
 * Revisión y elección del proyecto 
+* Evaluación del contenido y distribución previa de la tienda
 * Definición de roles y designación del scrum master
 * Definición de estructura de la wiki
 * Conocer las fortalezas y habilidades de los miembros del equipo
