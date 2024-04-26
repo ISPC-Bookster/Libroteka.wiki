@@ -1,6 +1,4 @@
-* Axel Cardozo 
-Mail: kakashigame4564@gmail.com 
-Usuario de GitHub: ExpertHacker444
+* Axel Cardozo - Mail: kakashigame4564@gmail.com / Usuario de GitHub: ExpertHacker444
 
 * Angel Villarreal Barroso 
 crangelvillarrealbarroso@gmail.com
