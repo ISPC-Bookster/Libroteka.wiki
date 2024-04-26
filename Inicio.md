@@ -1,4 +1,4 @@
-## Proyecto Integrador - Módulo Programador Web - 2024
+Proyecto Integrador - Módulo Programador Web - 2024
 
 - Equipo: Bookster
 - Proyecto: Libroteka
