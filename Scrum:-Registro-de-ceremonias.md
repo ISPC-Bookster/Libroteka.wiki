@@ -58,7 +58,7 @@ A mantener:
 A mejorar:
 
 * Refinar plazos de estimación y planificación
-* Organización de las reuniones
+* Planificación y organización de las reuniones
 
 # Sprint 1
 
