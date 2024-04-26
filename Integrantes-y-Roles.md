@@ -12,8 +12,7 @@ Giuliana Sofía, Gesto | Developer
 Luciana, Pucheta Iceta | Developer
 
 
-
-# * Angel Villarreal Barroso - Mail: crangelvillarrealbarroso@gmail.com / Usuario de GitHub: Angelvill321
+* Angel Villarreal Barroso - Mail: crangelvillarrealbarroso@gmail.com / Usuario de GitHub: Angelvill321
 
 * Axel Cardozo - Mail: kakashigame4564@gmail.com / Usuario de GitHub: ExpertHacker444
 
