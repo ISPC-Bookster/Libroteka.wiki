@@ -2,18 +2,21 @@
 
 ## Planning
 
-Planning-Sprint 1.
-
-Fecha: 05/09/2023.
+Fecha: 20/04/2024.
 
 Participantes:
 
-Gallardo Rios Agustín Nicolás
-Gillini Emiliano
-Maldonado Florencia Belén
-Moreno Milton José Luis
-Maldonado José
-Merlo Ana Rocío.
+* Cardozo Axel 
+* Villarreal Barroso Ángel  
+* Sapp Jorgelina 
+* Maldonado Florencia
+* Daniel Alejandro Segall  
+* Santiago Leandro  
+* Zapata Mónica Valeria 
+* Suarez Juan Pablo
+* Gesto Giuliana Sofía
+* Pucheta Iceta Luciana 
+
 La plannig tuvo como temas destacados:
 
 Elección del rubro de la página
