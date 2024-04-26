@@ -34,7 +34,7 @@ Duración: 20 minutos
 
 Participantes:
 
-* * Villarreal Barroso Ángel (Scrum Master)
+* Villarreal Barroso Ángel (Scrum Master)
 * Cardozo Axel 
 * Sapp Jorgelina 
 * Maldonado Florencia
@@ -46,8 +46,8 @@ Participantes:
 * Pucheta Iceta Luciana 
 
 Temas destacados:
-* Seguimiento del avance de las tareas asignadas a cada integrante
-* Revisión de las issues generadas
+* Seguimiento de las tareas asignadas a cada integrante
+* Revisión de las issues generadas y su avance
 * Validación de los puntos solicitados para el sprint 0
 * Verificación de la documentación
 * Revisión del documento IEEE 830
@@ -59,7 +59,7 @@ Obstáculos:
 Acciones futuras:
 * El administrador del repositorio va a generar los permisos para que los dos integrantes que no tienen acceso hasta el momento puedan hacer aportes en el repositorio
 * Se designa a un integrante más para colaborar en la elaboración del documento IEEE 830
-* Avanzar con las issues que restan teniendo siempre presente los plazos de entrega
+* Se va a seguir avanzando con las issues que restan teniendo siempre presente los plazos de entrega
 
 Conclusión:
 El avance es a buen ritmo de acuerdo a lo estimado en la planing y a las tareas designadas en la misma. 
