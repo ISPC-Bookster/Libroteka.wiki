@@ -11,15 +11,15 @@ Juan Pablo, Suarez | Developer
 Giuliana Sofía, Gesto | Developer
 Luciana, Pucheta Iceta | Developer
 
-* Axel Cardozo - Mail: kakashigame4564@gmail.com / Usuario de GitHub: ExpertHacker444
-
 * Angel Villarreal Barroso - Mail: crangelvillarrealbarroso@gmail.com / Usuario de GitHub: Angelvill321
 
-* Sapp, Jorgelina - Mail: jorgelinasapp@gmail.com / Usuario de GitHub: jorgelinasapp
+* Axel Cardozo - Mail: kakashigame4564@gmail.com / Usuario de GitHub: ExpertHacker444
+
+* Jorgelina Sapp - Mail: jorgelinasapp@gmail.com / Usuario de GitHub: jorgelinasapp
 
 * Florencia Maldonado - Mail: flor_maldonado13@hotmail.com / Usuario de GitHub: MaldonF
 
-* Segall Daniel Alejandro - Mail: segalldaniel60@gmail.com / Usuario de GitHub: pupaycleo
+* Daniel Alejandro Segall - Mail: segalldaniel60@gmail.com / Usuario de GitHub: pupaycleo
 
 * Leandro Santiago - Mail: leandro.s.cba@gmail.com  / Usuario de GitHub: leandros1793
 
