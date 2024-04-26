@@ -30,6 +30,42 @@ La plannig tuvo como temas destacados:
 ## Daily
 
 Fecha: 23/04/2024
+Duración: 20 minutos
+
+Participantes:
+
+* * Villarreal Barroso Ángel (Scrum Master)
+* Cardozo Axel 
+* Sapp Jorgelina 
+* Maldonado Florencia
+* Daniel Alejandro Segall  
+* Santiago Leandro  
+* Zapata Mónica Valeria 
+* Suarez Juan Pablo
+* Gesto Giuliana Sofía
+* Pucheta Iceta Luciana 
+
+Temas destacados:
+* Seguimiento del avance de las tareas asignadas a cada integrante
+* Revisión de las issues generadas
+* Validación de los puntos solicitados para el sprint 0
+* Verificación de la documentación
+* Revisión del documento IEEE 830
+
+Obstáculos: 
+* Dos personas no contaban con acceso como administradores para efectuar modificaciones en el repositorio de GitHub 
+* Aún faltaban especificaciones e información en el documento IEEE 830  
+
+Acciones futuras:
+* El administrador del repositorio va a generar los permisos para que los dos integrantes que no tienen acceso hasta el momento puedan hacer aportes en el repositorio
+* Se designa a un integrante más para colaborar en la elaboración del documento IEEE 830
+* Avanzar con las issues que restan teniendo siempre presente los plazos de entrega
+
+Conclusión:
+El avance es a buen ritmo de acuerdo a lo estimado en la planing y a las tareas designadas en la misma. 
+Tenemos que mantener la buena comunicación y acordamos dar aviso siempre que se presente algún obstáculo que no podamos resolver solos, así el equipo puede darnos soporte para seguir avanzando según los plazos estipulados.
+
+
 
 ## Retrospective
 
