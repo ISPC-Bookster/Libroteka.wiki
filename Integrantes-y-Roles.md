@@ -1,6 +1,6 @@
 Integrante | Rol
 -- | --
-Angel, Villarreal Barroso | Developer
+Angel, Villarreal Barroso | Scrum Master
 Axel, Cardozo | Developer
 Jorgelina, Sapp | Developer
 Florencia, Maldonado | Developer
