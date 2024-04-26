@@ -1,3 +1,16 @@
+Integrante | Rol
+-- | --
+Angel, Villarreal Barroso | Developer
+Axel, Cardozo | Developer
+Jorgelina, Sapp | Developer
+Florencia, Maldonado | Developer
+Daniel Alejandro, Segall | Developer
+Leandro, Santiago | Developer
+Mónica Valeria, Zapata | Developer
+Juan Pablo, Suarez | Developer
+Giuliana Sofía, Gesto | Developer
+Luciana, Pucheta Iceta | Developer
+
 * Axel Cardozo - Mail: kakashigame4564@gmail.com / Usuario de GitHub: ExpertHacker444
 
 * Angel Villarreal Barroso - Mail: crangelvillarrealbarroso@gmail.com / Usuario de GitHub: Angelvill321
