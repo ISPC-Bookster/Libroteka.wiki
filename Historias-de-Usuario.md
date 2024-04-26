@@ -83,7 +83,7 @@ Los usuarios tendrán la capacidad de agregar libros a su lista de deseos o carr
 La página permitirá una navegación fácil y rápida a través del catálogo, asegurando que los usuarios puedan encontrar libros de su interés de manera eficiente.
 
 
-### HU-010 Página de cada libro
+### HU-009 Página de cada libro
 
 El sistema cargará una página o pantalla que mostrará información detallada sobre el libro seleccionado.
 
@@ -99,7 +99,7 @@ La página permitirá una navegación fácil para regresar a la lista de resulta
 
 Si el usuario decide realizar la compra, se proporcionarán instrucciones claras para completar la transacción.
 
-### HU-011 Carrito de compras 
+### HU-010 Carrito de compras 
 
 El libro seleccionado se agrega al carrito de compras del usuario.
 
@@ -115,7 +115,7 @@ Los usuarios pueden acceder al carrito de compras desde cualquier parte de la ap
 
 Cuando los usuarios decidan finalizar su compra, podrán acceder al carrito, revisar los libros seleccionados y proceder al proceso de pago.
 
-### HU-012 Sección de ayuda
+### HU-011 Sección de ayuda
 
 La aplicación muestra una sección de ayuda que contiene información útil, preguntas frecuentes, tutoriales o enlaces a recursos de soporte.
 
@@ -131,7 +131,7 @@ Si la sección de ayuda se encuentra en línea (por ejemplo, en un sitio web), l
 
 El acceso a la sección de ayuda es consistente y está disponible en todas las partes de la aplicación donde los usuarios puedan necesitar asistencia.
 
-### HU-013 Reseñas y puntuación del libro
+### HU-012 Reseñas y puntuación del libro
 
 La aplicación permite al usuario redactar una reseña detallada del libro, que puede incluir comentarios, críticas y opiniones personales.
 
@@ -152,7 +152,7 @@ La aplicación realiza un seguimiento de la cantidad total de reseñas y la punt
 Si un usuario no ha iniciado sesión, se le solicita hacerlo antes de escribir una reseña o dar una puntuación.
 
 
-### HU-014 Pagar el carrito de compra
+### HU-013 Pagar el carrito de compra
 
 El sistema muestra al usuario un resumen detallado de los libros que están en su carrito de compra, incluyendo el título, autor y precio de cada libro.
 
@@ -174,7 +174,7 @@ Los libros comprados se eliminan automáticamente del carrito de compra del usua
 Los libros comprados quedan disponibles en la cuenta del usuario para su lectura o descarga, según el formato de los libros (físico o digital).
 
 
-### HU-016 Historial de compra
+### HU-014 Historial de compra
 
 El sistema muestra una lista de todas las compras previas del usuario, organizadas cronológicamente desde la más reciente hasta la más antigua.
 
@@ -190,7 +190,7 @@ El historial de compra es accesible en cualquier momento y desde cualquier dispo
 
 El sistema garantiza la seguridad de la información de compra y protege los datos personales del usuario.
 
-### HU-017 Notificaciones por email 
+### HU-015 Notificaciones por email 
 
 El sistema muestra una página de configuración de notificaciones por correo electrónico donde el usuario puede habilitar o deshabilitar diferentes tipos de notificaciones, como notificaciones de estado de pedido, promociones y actualizaciones del sitio.
 
@@ -207,16 +207,16 @@ Las notificaciones se envían al correo electrónico registrado en la cuenta del
 
 El usuario recibe una confirmación por correo electrónico después de cambiar sus preferencias de notificación.
 
-### HU-018 Sobre Nosotros 
+### HU-016 Sobre Nosotros 
 
 El usuario es redirigido redirige a la pagina "Sobre Nosotros" para poder ver quien esta detras de la pagina Libroteka
 
-### HU-019 Contacto
+### HU-017 Contacto
 
 El usuario es redirigido redirige a la pagina "Contacto" para poder contactarme con los dueños de la pagina
 
 
-### HU-020 Menú de navegación
+### HU-018 Menú de navegación
 
 En la parte superior de la página, el usuario ve un menú de navegación claramente visible y accesible que incluye enlaces a las secciones clave de la aplicación, como ""Inicio"", ""Explorar Libros"", ""Carrito de Compras"", ""Perfil"", ""Ayuda"" y ""Cerrar Sesión"".
 
