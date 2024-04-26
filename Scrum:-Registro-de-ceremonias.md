@@ -2,6 +2,8 @@
 
 ## Planning
 
+
+
 ## Daily
 
 ## Retrospective
