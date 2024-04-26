@@ -1,37 +1,20 @@
 * Axel Cardozo - Mail: kakashigame4564@gmail.com / Usuario de GitHub: ExpertHacker444
 
-* Angel Villarreal Barroso 
-crangelvillarrealbarroso@gmail.com
-Angelvill321
+* Angel Villarreal Barroso - Mail: crangelvillarrealbarroso@gmail.com / Usuario de GitHub: Angelvill321
 
-* Sapp, Jorgelina 
-jorgelinasapp@gmail.com
-jorgelinasapp
+* Sapp, Jorgelina - Mail: jorgelinasapp@gmail.com / Usuario de GitHub: jorgelinasapp
 
-* Florencia Maldonado
-Mail: flor_maldonado13@hotmail.com
-MaldonF
+* Florencia Maldonado - Mail: flor_maldonado13@hotmail.com / Usuario de GitHub: MaldonF
 
-* Segall Daniel Alejandro  
-segalldaniel60@gmail.com
-pupaycleo
+* Segall Daniel Alejandro - Mail: segalldaniel60@gmail.com / Usuario de GitHub: pupaycleo
 
-* Leandro Santiago 
-leandro.s.cba@gmail.com 
-leandros1793
+* Leandro Santiago - Mail: leandro.s.cba@gmail.com  / Usuario de GitHub: leandros1793
 
-* Mónica Valeria Zapata 
-profemonicazapata@gmail.com 
-mvzapata
+* Mónica Valeria Zapata - Mail: profemonicazapata@gmail.com / Usuario de GitHub: mvzapata
 
-* Juan Pablo Suarez 
-juanpa09y@gmail.com 
-JuanPSuarez
+* Juan Pablo Suarez - Mail: juanpa09y@gmail.com / Usuario de GitHub: JuanPSuarez
 
-* Giuliana Sofía Gesto
-Yellowgsg@gmail.com
-gsgesto
+* Giuliana Sofía Gesto - Mail: Yellowgsg@gmail.com / Usuario de GitHub: gsgesto
 
-* Luciana Pucheta Iceta
-puchetaluchi@gmail.com
+* Luciana Pucheta Iceta - Mail: puchetaluchi@gmail.com
 Luchipucheta
