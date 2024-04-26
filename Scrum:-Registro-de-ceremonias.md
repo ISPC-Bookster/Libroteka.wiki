@@ -30,7 +30,6 @@ La plannig tuvo como temas destacados:
 ## Daily
 
 Fecha: 23/04/2024
-Duración: 20 minutos
 
 Participantes:
 
@@ -45,7 +44,7 @@ Participantes:
 * Gesto Giuliana Sofía
 * Pucheta Iceta Luciana 
 
-Temas destacados:
+Temas tratados:
 * Seguimiento de las tareas asignadas a cada integrante
 * Revisión de las issues generadas y su avance
 * Validación de los puntos solicitados para el sprint 0
@@ -62,7 +61,7 @@ Acciones futuras:
 * Se va a seguir avanzando con las issues que restan teniendo siempre presente los plazos de entrega
 
 Conclusión:
-El avance es a buen ritmo de acuerdo a lo estimado en la planing y a las tareas designadas en la misma. 
+El avance es a buen ritmo de acuerdo a lo estimado en la plannig y a las tareas designadas en la misma. 
 Tenemos que mantener la buena comunicación y acordamos dar aviso siempre que se presente algún obstáculo que no podamos resolver solos, así el equipo puede darnos soporte para seguir avanzando según los plazos estipulados.
 
 
