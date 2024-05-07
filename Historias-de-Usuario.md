@@ -22,7 +22,7 @@ Cuando un usuario desea buscar un libro específico podrá utiliza la barra de b
 
 El sistema mostrará una lista de libros que coincidan con el criterio de búsqueda seleccionado.
 
-#HU-005 Registro de usuario
+### HU-005 Registro de usuario
 Cuando un usuario nuevo accede a la aplicación "Libroteka" y desea registrarse o cuando un usuario quiere realizar el pago
 
 El usuario verá un formulario de registro que solicitará información básica, como nombre, dirección de correo electrónico y contraseña.
