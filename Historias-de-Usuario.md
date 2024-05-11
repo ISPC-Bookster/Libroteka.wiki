@@ -232,6 +232,10 @@ Los íconos o etiquetas de texto en el menú son intuitivos y proporcionan una d
 
 Los cambios en el menú de navegación se guardan y se aplican a todas las páginas de la aplicación.
 
+### HU-019 Diagrama Entidad-Relación
+
+Logra actualizar el modelo conceptual (DER) y el modelo lógico de datos a utilizar.
+
 
 
 
