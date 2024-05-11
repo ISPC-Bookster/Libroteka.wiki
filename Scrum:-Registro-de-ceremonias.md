@@ -100,9 +100,99 @@ A mejorar:
 
 ## Planning
 
+Fecha: 02/05/2024.
+
+Participantes:
+
+* Cardozo Axel
+* Villarreal Barroso Ángel
+* Sapp Jorgelina
+* Maldonado Florencia
+* Daniel Alejandro Segall
+* Santiago Leandro
+* Zapata Mónica Valeria
+* Suarez Juan Pablo
+* Gesto Giuliana Sofía
+* Pucheta Iceta Luciana
+
+La plannig tuvo como temas destacados:
+
+* Revisión de las rúbricas de valoración
+* Definición de objetivos
+* Priorización de las tareas para tener mayor orden en el desarrollo
+* Generación de historias de usuario
+* Distribución de las issues entre los miembros del equipo
+* Estimación de los plazos de acuerdo a la fecha de entrega pactada
+
 ## Daily
 
+Fecha: 06/05/2024
+
+Participantes:
+
+* Villarreal Barroso Ángel (Scrum Master)
+* Cardozo Axel 
+* Sapp Jorgelina 
+* Maldonado Florencia
+* Daniel Alejandro Segall  
+* Santiago Leandro  
+* Zapata Mónica Valeria 
+* Suarez Juan Pablo
+* Gesto Giuliana Sofía
+* Pucheta Iceta Luciana 
+
+Temas tratados:
+* Seguimiento de las tareas asignadas a cada integrante
+* Revisión de las issues generadas y su avance
+* Validación de los criterios de aceptación para el sprint 1
+* Verificación de la documentación generada hasta el momento
+* Revisión del documento IEEE 830
+
+Obstáculos: 
+* Tres miembros del equipo no podían generar el entorno virtual
+* De acuerdo a la estimación de los plazos se presentan atrasos respecto a la parte de Back End
+* Al momento de probar las validaciones de los formularios, los datos no se validaban correctamente
+
+Acciones futuras:
+* Pudimos revisar los errores al momento de generar el entorno virtual y se avanzó en la creación del mismo
+* Dos personas se sumaron al equipo de Back End para poder avanzar con las tareas y se va a seguir avanzando de acuerdo a los tiempos estimados 
+* Se designó a una persona más para que pueda hacer de soporte y revisar el error en la validación de los formularios
+
+Conclusión:
+El avance respecto a la parte de Front End es de acuerdo al tiempo estimado en la plannig y sin mayores inconvenientes. 
+Se debe avanzar más en la parte de Back End y sortear los obstáculos que se presentaron. 
+Acordamos que la buena comunicación y la predisposición es primordial para avanzar. Si terminamos de hacer nuestra tarea designada, podemos brindar soporte con alguna tarea que necesite de mayor enfoque para finalizarse. 
+
 ## Retrospective
+
+Fecha: 12/05/2024.
+
+Participantes:
+
+* Cardozo Axel 
+* Villarreal Barroso Ángel  
+* Sapp Jorgelina 
+* Maldonado Florencia
+* Daniel Alejandro Segall  
+* Santiago Leandro  
+* Zapata Mónica Valeria 
+* Suarez Juan Pablo
+* Gesto Giuliana Sofía
+* Pucheta Iceta Luciana
+
+Al finalizar el sprint 1, pudimos comentar cuales fueron los puntos altos de nuestro trabajo y los aspectos que necesitamos trabajar a futuro para mejorar como equipo nuestro desempeño.
+
+A mantener:
+
+* Buena predisposición y colaboración entre los miembros
+* Organización y designación de roles, cada uno se sintió cómodo en la tarea asignada
+* Comunicación para comentar el proceso y pedir ayuda cuando se requiere
+
+A mejorar:
+
+* Plazos de gestión de las tareas, para llevarlas al día según fechas de estimación y planificación
+* Organización de las reuniones 
+
 
 # Sprint 2
 
