@@ -197,15 +197,22 @@ A mejorar:
 # Sprint 2
 
 ## Planning
+En esta ceremonia pudimos revisar los siguentes puntos para este nuevo sprint. 
+* Revisión de las tareas hechas y las que quedaron pendientes
+* Carga de issues
+* Priorizacion de los issues con respecto a la rúbrica de evaluación
+* Division de tareas y asignacion
+* Conocer las fortalezas y habilidades de los miembros del equipo
+
 
 ## Daily
 
-## Retrospective
+Las Dailies en general, fueron asíncronicas, por temas personales y por diserciones en el equipo.
 
-# Sprint 3
+Hubo conflictos de merge, que pudieron resolverse, pero esto genero demoras.
 
-## Planning
-
-## Daily
+Hubo conflcitos en el orden de prioridades y tiempo dedicado, entre responsabildiades personales y/o de otras materias.
 
 ## Retrospective
+
+
