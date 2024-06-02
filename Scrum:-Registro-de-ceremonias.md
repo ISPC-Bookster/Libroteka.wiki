@@ -197,7 +197,19 @@ A mejorar:
 # Sprint 2
 
 ## Planning
-En esta ceremonia pudimos revisar los siguentes puntos para este nuevo sprint. 
+
+Participantes:
+
+* Cardozo Axel
+* Villarreal Barroso Ángel
+* Maldonado Florencia
+* Daniel Alejandro Segall
+* Santiago Leandro
+* Suarez Juan Pablo
+* Gesto Giuliana Sofía
+* Pucheta Iceta Luciana
+
+En esta ceremonia pudimos revisar los siguientes puntos para este nuevo sprint. 
 * Revisión de las tareas hechas y las que quedaron pendientes
 * Carga de issues
 * Priorizacion de los issues con respecto a la rúbrica de evaluación
@@ -207,12 +219,56 @@ En esta ceremonia pudimos revisar los siguentes puntos para este nuevo sprint.
 
 ## Daily
 
-Las Dailies en general, fueron asíncronicas, por temas personales y por diserciones en el equipo.
+* Cardozo Axel
+* Villarreal Barroso Ángel
+* Maldonado Florencia
+* Daniel Alejandro Segall
+* Santiago Leandro
+* Suarez Juan Pablo
+* Gesto Giuliana Sofía
+* Pucheta Iceta Luciana
 
+Las Dailies en general, fueron asincrónicas, por temas personales y por deserciones en el equipo.
+Dos compañeras fueron dadas de baja de la materia y esto nos obligó a hacer un reordenamiento de las tareas y de los tiempos previstos.
 Hubo conflictos de merge, que pudieron resolverse, pero esto genero demoras.
+Hubo conflictos en el orden de prioridades y tiempo dedicado, entre responsabilidades personales y/o de otras materias.
 
-Hubo conflcitos en el orden de prioridades y tiempo dedicado, entre responsabildiades personales y/o de otras materias.
+A mantener:
+
+* Colaboración entre los miembros
+* Organización y designación de roles
+
+A mejorar:
+
+* Plazos de gestión de las tareas
+* Organización de las reuniones
+* Comunicación respecto a como va el progreso de las tareas designadas y lo que aún resta por hacer
 
 ## Retrospective
 
+Fecha: 02/06/2024.
+
+Participantes:
+
+* Cardozo Axel 
+* Villarreal Barroso Ángel   
+* Maldonado Florencia
+* Daniel Alejandro Segall  
+* Santiago Leandro  
+* Suarez Juan Pablo
+* Gesto Giuliana Sofía
+* Pucheta Iceta Luciana
+
+Al finalizar el sprint 2, pudimos comentar cuales fueron los puntos altos de nuestro trabajo y los aspectos que necesitamos trabajar a futuro para mejorar como equipo.
+
+A mantener:
+
+* Colaboración entre los miembros
+* Organización y designación de roles
+
+A mejorar:
+
+* Plazos de gestión de las tareas
+* Organización de las reuniones
+* Comunicación respecto a como va el progreso de las tareas designadas y lo que aún resta por hacer
 
