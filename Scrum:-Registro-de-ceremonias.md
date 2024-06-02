@@ -233,17 +233,6 @@ Dos compañeras fueron dadas de baja de la materia y esto nos obligó a hacer un
 Hubo conflictos de merge, que pudieron resolverse, pero esto genero demoras.
 Hubo conflictos en el orden de prioridades y tiempo dedicado, entre responsabilidades personales y/o de otras materias.
 
-A mantener:
-
-* Colaboración entre los miembros
-* Organización y designación de roles
-
-A mejorar:
-
-* Plazos de gestión de las tareas
-* Organización de las reuniones
-* Comunicación respecto a como va el progreso de las tareas designadas y lo que aún resta por hacer
-
 ## Retrospective
 
 Fecha: 02/06/2024.
@@ -269,6 +258,6 @@ A mantener:
 A mejorar:
 
 * Plazos de gestión de las tareas
-* Organización de las reuniones
+* Organización de las reuniones 
 * Comunicación respecto a como va el progreso de las tareas designadas y lo que aún resta por hacer
 
