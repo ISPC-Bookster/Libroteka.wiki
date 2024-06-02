@@ -1,4 +1,3 @@
-Formulario IEEE830
+Documento/Formulario IEEE830
 
-Documento: 
-[Bookster_ Libroteka - IEEE830 - 2024.pdf](https://github.com/ISPC-Bookster/Libroteka/files/15280744/Bookster_.Libroteka.-.IEEE830.-.2024.pdf)
+[Bookster: Libroteka - IEEE830 - 2024.pdf](https://github.com/user-attachments/files/15523767/Bookster_.Libroteka.-.IEEE830.-.2024.pdf)
